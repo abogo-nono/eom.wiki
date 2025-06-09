@@ -1,6 +1,6 @@
 # Welcome to EOM - Eye On Metadata Wiki
 
-![EOM Logo](https://raw.githubusercontent.com/abogo-nono/eom/master/images/logo.jpg)
+![EOM Logo](https://raw.githubusercontent.com/abogo-nono/eom/master/images/hero.jpg)
 
 **EOM (Eye On Metadata)** is a powerful, cross-platform desktop application for extracting, viewing, and managing metadata from various file formats, including images, videos, audio files, and documents.
 
